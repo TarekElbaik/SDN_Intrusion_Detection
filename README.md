@@ -541,7 +541,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 📞 Contact
 
-**Project Link**: [https://github.com/yourusername/sdn-ids-ips](https://github.com/yourusername/sdn-ids-ips)
+**Project Link**: https://github.com/TarekElbaik/SDN_Intrusion_Detection
 
 ---
 
